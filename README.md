@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://vaibhav-jha.onrender.com/"><img src="./vaibhav.svg" width="100%" alt="Vaibhav Jha — Python Backend Developer and Generative AI, Noida, India. Open my portfolio."></a>
+  <a href="https://vaibhav-jha.onrender.com/"><img src="./vaibhav.svg" width="100%" alt="Vaibhav Jha · Python Backend Developer · Generative AI · MCA graduate · Noida, India"></a>
 </p>
 
 <p align="center">
@@ -8,56 +8,98 @@
   <a href="mailto:jhavaibhav419@gmail.com"><img src="./mail.svg" width="104" alt="Email Vaibhav"></a>
 </p>
 
-I'm **Vaibhav Jha**, also known as **Vaibhav Sharma**. I build Python APIs and AI tools that help people find answers in documents, verify sources and catch duplicate invoices.
+## <img src="./h-me.svg" width="27" align="absmiddle" alt=""> About Me
 
-## Selected projects
+Hi, I'm **Vaibhav Jha**, also known as **Vaibhav Sharma**. I'm a Python backend developer based in Noida, India. I build REST APIs with FastAPI and use **generative AI** and **machine learning** to solve practical problems.
+
+I like building tools that let people check the results for themselves. In LeafSift, you can trace an answer back to its source. In InsurePredict, you can see the probability behind each insurance premium category.
+
+**I'm open to backend development and AI engineering opportunities.**
+
+## <img src="./h-case.svg" width="27" align="absmiddle" alt=""> Experience & Education
 
 <p align="center">
-  <a href="https://github.com/Vaibhav75058/LeafSift"><img src="./leafsift.svg" width="350" alt="LeafSift — ask questions about documents and check the sources. View code."></a>&ensp;
-  <a href="https://github.com/Vaibhav75058/InsurePredict"><img src="./insurepredict.svg" width="350" alt="InsurePredict — classify insurance premiums with a FastAPI backend. View code."></a>
-  <br>
-  <a href="https://github.com/Vaibhav75058/InvoiceDigitizer"><img src="./invoicedigitizer.svg" width="350" alt="InvoiceDigitizer — scan invoices locally and flag duplicates. View code."></a>&ensp;
-  <a href="https://vaibhav-jha.onrender.com/"><img src="./portfolio.svg" width="350" alt="Open my live portfolio and try its AI assistant."></a>
+  <img src="./experience.svg" width="350" alt="IQ10 Technologies · Software Developer · January 2026 to present">&ensp;
+  <img src="./education.svg" width="350" alt="Master of Computer Applications · CSJMU, Kanpur · 2026">
 </p>
 
-<details>
-<summary><strong>How the four projects work</strong></summary>
+At **IQ10 Technologies**, I work on client-reported software issues. I reproduce the problem, trace its cause and check that the fix works for the person who reported it.
 
-#### [LeafSift](https://github.com/Vaibhav75058/LeafSift) · Document intelligence
+I completed my **Master of Computer Applications (MCA)** at Chhatrapati Shahu Ji Maharaj University, Kanpur, in 2026.
 
-When I ask a question about a document, I want to check the answer against the original. LeafSift returns source references alongside its answers. It also compares documents and exports extracted tables to CSV or Excel.
+## <img src="./h-tech.svg" width="27" align="absmiddle" alt=""> Technology Stack
 
-`Python` `Gemini` `Streamlit`
+<p align="center">
+  <img src="./languages.svg" width="350" alt="Programming languages and web technologies · Python, JavaScript, HTML5, CSS3, SQL, Bash">&ensp;
+  <img src="./backend.svg" width="350" alt="Backend and databases · FastAPI, Node.js, Express.js, MongoDB, SQLite, REST APIs">
+  <br>
+  <img src="./ai-ml.svg" width="350" alt="Artificial intelligence and machine learning · Generative AI, Gemini AI, scikit-learn, pandas, NumPy, Streamlit, LLMs, OCR">&ensp;
+  <img src="./toolkit.svg" width="350" alt="Cloud, DevOps and development tools · AWS, Docker, Linux, Git, GitHub, VS Code, Postman, Ubuntu">
+</p>
 
-#### [InsurePredict](https://github.com/Vaibhav75058/InsurePredict) · Machine learning API
+## <img src="./h-work.svg" width="27" align="absmiddle" alt=""> Featured Projects
 
-A FastAPI endpoint validates the input with Pydantic and runs a random forest classifier. The Streamlit interface shows the predicted insurance premium category and the probability for each class.
+<a href="https://github.com/Vaibhav75058/LeafSift"><img src="./leafsift.svg" width="100%" alt="LeafSift · Multimodal document intelligence · Python, Gemini AI and Streamlit"></a>
 
-`Python` `scikit-learn` `FastAPI` `Docker` · [Try the app](https://insurepredict-model.streamlit.app/)
+**LeafSift** lets you ask questions about PDFs, images, spreadsheets and text files. Each answer includes references so you can verify it against the original document.
 
-#### [InvoiceDigitizer](https://github.com/Vaibhav75058/InvoiceDigitizer) · Invoice processing
+- Summarize a document or compare two versions side by side.
+- Extract tables and export structured data to CSV or Excel.
 
-This command-line tool reads invoices with local OCR, checks the amounts and flags duplicate records. It stores the results in SQLite.
+[View source code ↗](https://github.com/Vaibhav75058/LeafSift)
 
-`Python` `OCR` `SQLite`
+<a href="https://github.com/Vaibhav75058/InsurePredict"><img src="./insurepredict.svg" width="100%" alt="InsurePredict · Insurance premium prediction · Python, scikit-learn, FastAPI, Streamlit and Docker"></a>
 
-#### [Portfolio assistant](https://vaibhav-jha.onrender.com/) · Conversational AI
+**InsurePredict** uses a random forest classifier to predict whether an insurance premium falls in the low, medium or high category.
 
-The assistant answers questions about my work in English, Hindi and Hinglish. The server checks the selected topics against my profile data and handles requests outside that scope.
+- A FastAPI endpoint validates inputs with Pydantic and returns predictions.
+- A Streamlit dashboard shows class probabilities and prediction history. Docker packages the API and dashboard separately.
 
-`Node.js` `JavaScript` `Gemini`
+[View source code ↗](https://github.com/Vaibhav75058/InsurePredict) &nbsp; · &nbsp; [Try the live application ↗](https://insurepredict-model.streamlit.app/)
 
-</details>
+<a href="https://github.com/Vaibhav75058/InvoiceDigitizer"><img src="./invoicedigitizer.svg" width="100%" alt="InvoiceDigitizer · Invoice digitization and validation · Python, OCR and SQLite"></a>
 
-<details>
-<summary><strong>Experience, education and current focus</strong></summary>
+**InvoiceDigitizer** turns scanned invoices into searchable records from the command line.
 
-I work at **IQ10 Technologies** and hold a Master of Computer Applications from **Chhatrapati Shahu Ji Maharaj University, Kanpur**.
+- Local optical character recognition (OCR) extracts the invoice data.
+- The tool checks financial totals, flags duplicates and stores records in SQLite.
 
-I'm building my Linux and AWS skills by working with Ubuntu on EC2 and deploying containerized Python applications.
+[View source code ↗](https://github.com/Vaibhav75058/InvoiceDigitizer)
 
-</details>
+<a href="https://vaibhav-jha.onrender.com/"><img src="./portfolio.svg" width="100%" alt="AI-Powered Personal Portfolio · JavaScript, Node.js and Gemini AI"></a>
+
+**My portfolio assistant** answers questions about my experience, skills and projects in English, Hindi and Hinglish.
+
+- It follows the conversation and uses my profile as its source of information.
+- Visitors can explore the interactive project showcase or ask a follow-up question about a specific project.
+
+[Visit my portfolio ↗](https://vaibhav-jha.onrender.com/) &nbsp; · &nbsp; Try asking “Which projects use FastAPI?”
+
+## <img src="./h-learn.svg" width="27" align="absmiddle" alt=""> Currently Learning
+
+- **Generative AI and large language models** — grounding answers in source documents.
+- **AWS cloud computing** — running applications on EC2.
+- **Linux administration** — managing files, permissions and logs in Ubuntu.
+- **Backend architecture** — organizing validation and application logic in APIs.
+- **Containerization and deployment** — running frontend and backend services in Docker.
+
+## <img src="./h-github.svg" width="27" align="absmiddle" alt=""> GitHub Activity
+
+<p align="center">
+  <a href="https://github.com/Vaibhav75058?tab=repositories"><img src="./repositories.svg" width="350" alt="View my repositories"></a>&ensp;
+  <a href="https://github.com/Vaibhav75058#year-list-container"><img src="./contributions.svg" width="350" alt="Explore my contribution history"></a>
+</p>
 
 ---
 
-**Curious about my work?** Ask [my AI assistant](https://vaibhav-jha.onrender.com/) “Which projects use FastAPI?” or [connect on LinkedIn](https://www.linkedin.com/in/vaibhav-mca/).
+<h2 align="center">Let's Connect</h2>
+
+<p align="center">Have a role, technical question or collaboration in mind? I'd love to hear from you.</p>
+
+<p align="center">
+  <a href="https://vaibhav-jha.onrender.com/"><img src="./visit.svg" width="104" alt="Portfolio"></a>&ensp;
+  <a href="https://www.linkedin.com/in/vaibhav-mca/"><img src="./connect.svg" width="104" alt="LinkedIn"></a>&ensp;
+  <a href="mailto:jhavaibhav419@gmail.com"><img src="./mail.svg" width="104" alt="Email Vaibhav"></a>
+</p>
+
+<p align="center"><em>Thanks for visiting!</em></p>
